@@ -25,9 +25,21 @@ Run tests:
 
 ## 3. Screenshots
 
-Screenshots of the Main output and successful tests are stored in:
+### Main program
 
-    docs/screenshots/
+![Main output](docs/screenshots/main-1.png)
+
+![Main output continued](docs/screenshots/main-2.png)
+
+### Tests
+
+![Test results](docs/screenshots/tests-1.png)
+
+![Test results continued](docs/screenshots/tests-2.png)
+
+### UML Class Diagram
+
+![UML Diagram](docs/screenshots/classes.png)
 
 ## 4. Questions
 
