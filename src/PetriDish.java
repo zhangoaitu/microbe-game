@@ -65,7 +65,8 @@ public class PetriDish {
                 daughtersAdded++;
             }
         }
-        return daughtersAdded;
+        removeDead();
+	return daughtersAdded;
     }
     public int countAlive() {
         int aliveCount = 0;

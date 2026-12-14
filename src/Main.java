@@ -51,14 +51,9 @@ public class Main {
 
             // Печатаем состояние чашки после каждого шага.
             dish.printReport();
-
-            // Удаляем мёртвых микробов, чтобы освободить ячейки массива.
-            int removed = dish.removeDead();
-
-            if (removed > 0) {
-                System.out.println("Dead microbes removed: " + removed);
-            }
-        }
+	}
+	
+  
 
         // В конце показываем итоговые результаты.
         System.out.println("\n========== FINAL RESULTS ==========");
